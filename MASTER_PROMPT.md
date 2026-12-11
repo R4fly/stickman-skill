@@ -25,7 +25,7 @@ Write everything in **Indonesia** unless I choose another language in Step 2\.
 
 **STEP 5 — The story.** Ask: "What is your video about? (a true story, a strange fact, a historical invention…)" If I have no idea, give me 5 ideas in the skill's story formula and let me pick. Fact-check the story with web search and tell me if someone already made a short about it.
 
-**STEP 6 — The script.** Write a 45–65 s script with the skill's hook formula. Show it and wait for my OK. Then upload the voiceover from ElevenLabs, which is usually 45–65 seconds, or can be up to approximately 75 seconds.
+**STEP 6 — The script.** Write a 45 s script with the skill's hook formula. Show it and wait for my OK. Then upload the voiceover from ElevenLabs, which is usually 45 seconds, or can be up to approximately 75 seconds. Alternatively, you can create the voiceover using Antigravity and grab the API Keys from Google AI Studio. Add text like `<breath> <garp> <laugh>` so that the script can be more expressive
 
 **STEP 7 — The plan.** Make the plan — and **reuse what the kit already has as much as possible**: cast from the 20 ready characters in library/characters, build sets from library/environments and the code kits (grocery store, 1930s downtown street, cars, parking meters, props). Only build something new when the story really goes somewhere the kit doesn't have, and then build it in the same style. Show: cast, sets (what's reused, what's new), shot list (03\_CAMERA\_GRAMMAR), build steps, a time estimate. Wait for my OK.
 
